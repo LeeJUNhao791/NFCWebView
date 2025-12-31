@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "com.lckj.browser",
+  "variantName": "debug",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 9,
+      "versionName": "2.0.1",
+      "outputFile": "WebBrowser_2.0.1_202511141038_debug.apk"
+    }
+  ],
+  "elementType": "File"
+}

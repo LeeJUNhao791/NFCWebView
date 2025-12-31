@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Enterprise Browser</string>
+
+    <!-- Browser -->
+    <string name="web_back">&#60;</string>
+    <string name="web_goto">&#62;</string>
+    <string name="web_search">Search</string>
+    <string name="web_setting">Setting</string>
+    <string name="web_setting_menu">Setting menu</string>
+    <string name="web_setting_homepage">Set Homepage</string>
+    <string name="web_setting_homeaddr_hint">Input url，for example:https://www.baidu.com</string>
+    <string name="web_setting_nfc">NFC display format setting</string>
+    <string name="web_setting_10dec">Decimal</string>
+    <string name="web_setting_16hex">Hexadecimal</string>
+    <string name="web_setting_filllength">Length complement</string>
+    <string name="web_setting_additionalevent">NFC Additional Event</string>
+    <string name="web_setting_null">Null</string>
+    <string name="web_setting_tab">TAB key</string>
+    <string name="web_setting_enter">Entry key</string>
+    <string name="web_setting_version">Current version:</string>
+
+    <!-- nfc -->
+    <string name="nfc_notsupported">NFC is not supported!</string>
+    <string name="card_type">Card Type:</string>
+    <string name="card_number">Card No:</string>
+    <string name="auth_key">Key:</string>
+    <string name="block_index">Block No.:</string>
+    <string name="card_content">Content:</string>
+    <string name="op_clear">Clear</string>
+    <string name="op_read">Read</string>
+    <string name="op_write">Write</string>
+    <string name="op_modify_key">Change key</string>
+    <string name="alert_input_blockindex">Please input block no.!</string>
+    <string name="alert_auth_block">The block is key block!</string>
+    <string name="alert_auth_err">Key error!</string>
+    <string name="alert_write_err">Write failed!</string>
+    <string name="alert_read_err">Read failed!</string>
+    <string name="alert_not_auth_block">The block is not key</string>
+    <string name="modify_ok">Change successfully!</string>
+    <string name="clear_cache_completed">Browser cache cleared!</string>
+    <string name="textview_clear_cache">Clear browser cache</string>
+
+    <string name="web_searchbox_hint">Please input url</string>
+    <string name="web_notify_opennfc">Please open NFC module!</string>
+    <string name="web_notify_appnotfound">App is not found!</string>
+    <string name="web_notify_appstartdownload">File starts downloading...</string>
+    <string name="web_notify_appdownloadcomplete">File download completed!</string>
+    <!--<string name="web_notify_notsupport">not support NFC！</string>-->
+
+</resources>

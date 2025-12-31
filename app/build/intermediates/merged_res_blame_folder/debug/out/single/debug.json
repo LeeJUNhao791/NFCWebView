@@ -1,0 +1,190 @@
+[
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/xml_nfc_tech_filter.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/xml/nfc_tech_filter.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_check.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_check_button.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_check_button.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_shape_no_check.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/shape_no_check.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/layout_layout_zxing.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/layout/layout_zxing.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_clearcache.png.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/clearcache.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/xml_file_paths.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_back_disabled.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_back_disabled.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/layout_activity_qr_code.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/layout/activity_qr_code.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_refresh.png.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/refresh.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_input_delete.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_input_delete.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/xml_network_security_config.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_selector_radiobutton.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/selector_radiobutton.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_check_button_selected.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_check_button_selected.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_no_check.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_no_check.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_back.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/raw_msg.mp3.flat",
+        "source": "com.lckj.browser.app-main-19:/raw/msg.mp3"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/layout_layout_bottomsheetdialog.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/layout/layout_bottomsheetdialog.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_shape_checked.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/shape_checked.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_selector_button.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/selector_button.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/layout_activity_main.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_picturetest.jpg.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/picturetest.jpg"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_setting.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_setting.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_forward.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_forward.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_homepage.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_homepage.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_bg_search_layout.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/bg_search_layout.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.lckj.browser.app-main-19:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_forward_disabled.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_forward_disabled.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_refresh.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_launcher.png.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_launcher.png"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_ic_search.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_bg_btn.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/bg_btn.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_bg_shape_dialog.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/bg_shape_dialog.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/drawable_selector_radiobutton_text.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/drawable/selector_radiobutton_text.xml"
+    },
+    {
+        "merged": "com.lckj.browser.app-merged_res-17:/layout_item_setting_menu.xml.flat",
+        "source": "com.lckj.browser.app-main-19:/layout/item_setting_menu.xml"
+    }
+]

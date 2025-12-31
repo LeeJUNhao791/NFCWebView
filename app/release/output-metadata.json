@@ -1,18 +1,20 @@
 {
-  "version": 2,
+  "version": 3,
   "artifactType": {
     "type": "APK",
     "kind": "Directory"
   },
   "applicationId": "com.lckj.browser",
-  "variantName": "processReleaseResources",
+  "variantName": "release",
   "elements": [
     {
       "type": "SINGLE",
       "filters": [],
+      "attributes": [],
       "versionCode": 9,
-      "versionName": "1.0.11",
-      "outputFile": "WebBrowser_1.0.11_202501091508_release.apk"
+      "versionName": "2.0.1",
+      "outputFile": "WebBrowser_2.0.1_202512311700_release.apk"
     }
-  ]
+  ],
+  "elementType": "File"
 }

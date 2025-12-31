@@ -3,6 +3,24 @@ plugins {
 }
 
 android {
+    
+    //TODO: 2023-01-02
+    signingConfigs {
+        debug {
+            storeFile file('G:\\Jh_work\\签名证书\\lckj.jks')
+            storePassword 'lckj20210302#'
+            keyAlias 'key0'
+            keyPassword 'lckj20210302#'
+        }
+        release{
+            storeFile file('G:\\Jh_work\\签名证书\\lckj.jks')
+            storePassword 'lckj20210302#'
+            keyAlias 'key0'
+            keyPassword 'lckj20210302#'
+        }
+    }
+    //TODO: END
+
     namespace 'com.lckj.browser'
     compileSdkVersion 34
     buildToolsVersion "30.0.3"

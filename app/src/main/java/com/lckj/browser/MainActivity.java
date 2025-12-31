@@ -465,9 +465,9 @@ public class MainActivity extends AppCompatActivity implements ToastAction, View
 
             @Override
             public void onReceivedSslError(WebView view, SslErrorHandler handler, SslError error) {
-                super.onReceivedSslError(view, handler, error);
-                error.getCertificate();
-                handler.proceed();
+//                super.onReceivedSslError(view, handler, error);
+//                error.getCertificate();
+                handler.proceed();//表示忽略证书错误，继续加载
                 Log.e(WEB_TAG, "onReceivedSslError -> url:" + error.getUrl() + "  /  " + error.getPrimaryError());
             }
 

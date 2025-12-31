@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alert_auth_block">此块是密钥块!</string>
+    <string name="alert_auth_err">密钥错误!</string>
+    <string name="alert_input_blockindex">请输入块号!</string>
+    <string name="alert_not_auth_block">此块不是秘钥块！</string>
+    <string name="alert_read_err">读取失败!</string>
+    <string name="alert_write_err">写入失败!</string>
+    <string name="app_name">企业浏览器</string>
+    <string name="auth_key">密钥:</string>
+    <string name="block_index">块号:</string>
+    <string name="card_content">内容:</string>
+    <string name="card_number">卡号:</string>
+    <string name="card_type">卡类型:</string>
+    <string name="clear_cache_completed">浏览器缓存已清除！</string>
+    <string name="modify_ok">修改成功！</string>
+    <string name="nfc_notsupported">不支持NFC！</string>
+    <string name="op_clear">清空</string>
+    <string name="op_modify_key">修改密钥</string>
+    <string name="op_read">读取</string>
+    <string name="op_write">写入</string>
+    <string name="textview_clear_cache">清除浏览器缓存</string>
+    <string name="web_back">&lt;</string>
+    <string name="web_goto">></string>
+    <string name="web_notify_appdownloadcomplete">文件下载完成！</string>
+    <string name="web_notify_appnotfound">应用未找到！</string>
+    <string name="web_notify_appstartdownload">开始下载文件...</string>
+    <string name="web_notify_opennfc">请开启NFC选项！</string>
+    <string name="web_search">搜索</string>
+    <string name="web_searchbox_hint">请输入网站链接</string>
+    <string name="web_setting">设置</string>
+    <string name="web_setting_10dec">10进制</string>
+    <string name="web_setting_16hex">16进制</string>
+    <string name="web_setting_additionalevent">NFC附加动作: </string>
+    <string name="web_setting_enter">回车键</string>
+    <string name="web_setting_filllength">长度补齐</string>
+    <string name="web_setting_homeaddr_hint">请输入地址，例:https://www.baidu.com</string>
+    <string name="web_setting_homepage">主页设置: </string>
+    <string name="web_setting_menu">设置菜单</string>
+    <string name="web_setting_nfc">NFC显示格式设置: </string>
+    <string name="web_setting_null">无</string>
+    <string name="web_setting_tab">TAB键</string>
+    <string name="web_setting_version">当前浏览器版本号：</string>
+</resources>

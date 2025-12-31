@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context="com.lckj.browser.MainActivity">
+
+    <TextView
+        android:id="@+id/wv_title"
+        android:layout_width="match_parent"
+        android:layout_height="1dp" />
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/search_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_42"
+            android:layout_marginLeft="@dimen/dp_8"
+            android:layout_marginRight="@dimen/dp_8"
+            android:layout_marginBottom="@dimen/dp_4"
+            android:background="@drawable/bg_search_layout"
+            android:orientation="horizontal">
+
+            <com.lckj.browser.customs.ClearEditText
+                android:id="@+id/wv_search_text"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginRight="@dimen/dp_4"
+                android:layout_weight="4"
+                android:background="@color/transparent"
+                android:drawableLeft="@drawable/ic_search"
+                android:drawablePadding="@dimen/dp_10"
+                android:hint="@string/web_searchbox_hint"
+                android:imeOptions="actionGo"
+                android:maxLines="1"
+                android:paddingLeft="@dimen/dp_12"
+                android:singleLine="true" />
+
+            <TextView
+                android:id="@+id/wv_search_btn"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp_32"
+                android:layout_gravity="center_vertical"
+                android:layout_marginRight="@dimen/dp_4"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn"
+                android:gravity="center"
+                android:text="@string/web_search"
+                android:textColor="@color/white"
+                android:textSize="@dimen/dp_14"
+                android:visibility="visible" />
+        </LinearLayout>
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <ProgressBar
+        android:id="@+id/wv_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_4"
+        android:max="100"
+        android:progress="0"
+        android:visibility="gone" />
+
+    <WebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:id="@+id/ll_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:layout_gravity="bottom"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/wv_back"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/black50"
+            android:gravity="center"
+            android:scaleType="center"
+            android:src="@drawable/ic_back" />
+
+        <ImageView
+            android:id="@+id/wv_refresh"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/black50"
+            android:gravity="center"
+            android:scaleType="center"
+            android:src="@drawable/ic_refresh" />
+
+        <ImageView
+            android:id="@+id/wv_goto"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/black50"
+            android:gravity="center"
+            android:scaleType="center"
+            android:src="@drawable/ic_forward" />
+
+        <ImageView
+            android:id="@+id/wv_setting"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/black50"
+            android:gravity="center"
+            android:paddingTop="@dimen/dp_2"
+            android:scaleType="center"
+            android:src="@drawable/ic_setting" />
+
+        <ImageView
+            android:id="@+id/wv_homepage"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/black50"
+            android:gravity="center"
+            android:paddingTop="@dimen/dp_2"
+            android:scaleType="center"
+            android:src="@drawable/ic_homepage" />
+    </LinearLayout>
+
+</LinearLayout>

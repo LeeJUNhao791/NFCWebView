@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "G:\\A_____TestDemo\\NFCWebView\\app\\build\\intermediates\\incremental\\mergeReleaseResources\\merged.dir\\values-sw392dp-v13\\values-sw392dp-v13.xml",
+            "outputFile": "com.lckj.browser.app-mergeReleaseResources-15:/values-sw392dp-v13/values-sw392dp-v13.xml",
             "map": [
                 {
                     "source": "G:\\A_____TestDemo\\NFCWebView\\app\\src\\main\\res\\values-sw392dp\\dimens.xml",

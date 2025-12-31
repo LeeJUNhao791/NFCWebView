@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "G:\\A_____TestDemo\\NFCWebView\\app\\build\\intermediates\\incremental\\mergeReleaseResources\\merged.dir\\values-he\\values-he.xml",
+            "outputFile": "com.lckj.browser.app-mergeReleaseResources-15:/values-he/values-he.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Administrator\\.gradle\\caches\\transforms-2\\files-2.1\\1390890fd4d11429c9b7240a9c92b8c3\\jetified-zxing-android-embedded-3.6.0\\res\\values-he\\values-he.xml",
+                    "source": "F:\\jh_work\\Jh_android\\PrintDemo\\.gradle\\caches\\transforms-3\\6c8838cff68a8fdcea27ed2fd153f30d\\transformed\\jetified-zxing-android-embedded-3.6.0\\res\\values-he\\values-he.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

@@ -2,13 +2,11 @@
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="com.lckj.browser"
 4    android:versionCode="9"
-5    android:versionName="1.0.11" >
+5    android:versionName="2.0.1" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="21"
-8-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml
-9        android:targetSdkVersion="30" />
-9-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="34" />
 10
 11    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 11-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:5:5-81
@@ -29,183 +27,218 @@
 16-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:10:5-62
 16-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:10:22-59
 17    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
-17-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:11:5-86
+17-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:11:5-12:47
 17-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:11:22-83
 18    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-18-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:12:5-81
-18-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:12:22-78
+18-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:13:5-81
+18-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:13:22-78
 19    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-19-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:13:5-80
-19-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:13:22-77
+19-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:14:5-80
+19-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:14:22-77
 20    <uses-permission android:name="android.permission.INTERNET" />
 20-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:9:5-67
 20-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:9:22-64
 21    <uses-permission android:name="android.permission.VIBRATE" />
-21-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:15:5-66
-21-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:15:22-63
+21-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:16:5-66
+21-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:16:22-63
 22    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-22-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:12:5-81
-22-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:12:22-78
+22-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:13:5-81
+22-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:13:22-78
 23
-24    <!-- 添加了这句代码，会使得在应用商店下载应用是过滤掉不支持NFC功能的设备 -->
-25    <uses-feature
-25-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:19:5-21:35
-26        android:name="android.hardware.nfc"
-26-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:20:9-44
-27        android:required="true" />
-27-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:21:9-32
-28
-29    <uses-permission android:name="android.permission.CAMERA" /> <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
-29-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:22:5-65
-29-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:22:22-62
-30    <uses-feature
-30-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:25:5-27:36
-31        android:name="android.hardware.camera"
-31-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:26:9-47
-32        android:required="false" />
-32-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:27:9-33
+24    <!-- Android 13 新增权限 -->
+25    <uses-permission
+25-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:20:5-21:38
+26        android:name="android.permission.READ_MEDIA_IMAGES"
+26-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:20:22-73
+27        android:minSdkVersion="33" />
+27-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:21:9-35
+28    <uses-permission
+28-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:22:5-23:38
+29        android:name="android.permission.READ_MEDIA_VIDEO"
+29-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:22:22-72
+30        android:minSdkVersion="33" />
+30-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:23:9-35
+31
+32    <!-- 添加了这句代码，会使得在应用商店下载应用是过滤掉不支持NFC功能的设备 -->
 33    <uses-feature
-33-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:28:5-30:36
-34        android:name="android.hardware.camera.front"
-34-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:29:9-53
-35        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
-35-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:30:9-33
-36    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
-37    <uses-feature
-37-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:33:5-35:36
-38        android:name="android.hardware.camera.autofocus"
-38-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:34:9-57
-39        android:required="false" />
-39-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:35:9-33
-40    <uses-feature
-40-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:36:5-38:36
-41        android:name="android.hardware.camera.flash"
-41-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:37:9-53
-42        android:required="false" />
-42-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:38:9-33
-43    <uses-feature
-43-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:39:5-41:36
-44        android:name="android.hardware.screen.landscape"
-44-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:40:9-57
-45        android:required="false" />
-45-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:41:9-33
-46    <uses-feature
-46-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:42:5-44:36
-47        android:name="android.hardware.wifi"
-47-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:43:9-45
-48        android:required="false" />
-48-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:44:9-33
-49
-50    <application
-50-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:23:5-75:19
-51        android:name="com.lckj.browser.App"
-51-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:24:9-28
-52        android:allowBackup="true"
-52-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:25:9-35
-53        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-53-->[androidx.core:core:1.3.1] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\d9834af9f7c5bc5baaaaeabe1666aa9d\core-1.3.1\AndroidManifest.xml:24:18-86
-54        android:icon="@mipmap/ic_launcher"
-54-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:26:9-43
-55        android:label="@string/app_name"
-55-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:27:9-41
-56        android:networkSecurityConfig="@xml/network_security_config"
-56-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:28:9-69
-57        android:requestLegacyExternalStorage="true"
-57-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:29:9-52
-58        android:roundIcon="@mipmap/ic_launcher_round"
-58-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:30:9-54
-59        android:supportsRtl="true"
-59-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:31:9-35
-60        android:theme="@style/MyTheme"
-60-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:32:9-39
-61        android:usesCleartextTraffic="true" >
-61-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:33:9-44
-62        <activity
-62-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:36:9-71:20
-63            android:name="com.lckj.browser.MainActivity"
-63-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:37:13-41
-64            android:alwaysRetainTaskState="true"
-64-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:38:13-49
-65            android:configChanges="orientation|screenSize|keyboardHidden"
-65-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:39:13-74
-66            android:launchMode="singleInstance"
-66-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:40:13-48
-67            android:screenOrientation="portrait" >
-67-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:41:13-49
-68            <intent-filter>
-68-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:42:13-46:29
-69                <action android:name="android.intent.action.MAIN" />
-69-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:43:17-69
-69-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:43:25-66
-70
-71                <category android:name="android.intent.category.LAUNCHER" />
-71-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:45:17-77
-71-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:45:27-74
-72            </intent-filter>
-73            <intent-filter>
-73-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:48:13-56:29
-74                <category android:name="android.intent.category.DEFAULT" />
-74-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:49:17-76
-74-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:49:27-73
-75
-76                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
-76-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:50:17-77
-76-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:50:25-74
-77
-78                <data
-78-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:51:17-55:54
-79                    android:host="*"
-79-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:52:21-37
-80                    android:pathPrefix=""
-80-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:53:21-42
-81                    android:scheme="http" />
-81-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:54:21-42
+33-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:26:5-28:35
+34        android:name="android.hardware.nfc"
+34-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:27:9-44
+35        android:required="true" />
+35-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:28:9-32
+36
+37    <uses-permission android:name="android.permission.CAMERA" /> <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
+37-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:22:5-65
+37-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:22:22-62
+38    <uses-feature
+38-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:25:5-27:36
+39        android:name="android.hardware.camera"
+39-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:26:9-47
+40        android:required="false" />
+40-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:27:9-33
+41    <uses-feature
+41-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:28:5-30:36
+42        android:name="android.hardware.camera.front"
+42-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:29:9-53
+43        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+43-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:30:9-33
+44    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+45    <uses-feature
+45-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:33:5-35:36
+46        android:name="android.hardware.camera.autofocus"
+46-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:34:9-57
+47        android:required="false" />
+47-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:35:9-33
+48    <uses-feature
+48-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:36:5-38:36
+49        android:name="android.hardware.camera.flash"
+49-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:37:9-53
+50        android:required="false" />
+50-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:38:9-33
+51    <uses-feature
+51-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:39:5-41:36
+52        android:name="android.hardware.screen.landscape"
+52-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:40:9-57
+53        android:required="false" />
+53-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:41:9-33
+54    <uses-feature
+54-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:42:5-44:36
+55        android:name="android.hardware.wifi"
+55-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:43:9-45
+56        android:required="false" />
+56-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:44:9-33
+57
+58    <application
+58-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:30:5-92:19
+59        android:name="com.lckj.browser.App"
+59-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:31:9-28
+60        android:allowBackup="true"
+60-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:32:9-35
+61        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+61-->[androidx.core:core:1.3.1] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\f2b73de7c102003005fb8b10db05e65e\transformed\core-1.3.1\AndroidManifest.xml:24:18-86
+62        android:extractNativeLibs="true"
+63        android:icon="@mipmap/ic_launcher"
+63-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:33:9-43
+64        android:label="@string/app_name"
+64-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:34:9-41
+65        android:networkSecurityConfig="@xml/network_security_config"
+65-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:35:9-69
+66        android:requestLegacyExternalStorage="true"
+66-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:36:9-52
+67        android:roundIcon="@mipmap/ic_launcher_round"
+67-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:37:9-54
+68        android:supportsRtl="true"
+68-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:38:9-35
+69        android:theme="@style/MyTheme"
+69-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:39:9-39
+70        android:usesCleartextTraffic="true" >
+70-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:40:9-44
+71        <activity
+71-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:43:9-79:20
+72            android:name="com.lckj.browser.MainActivity"
+72-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:44:13-41
+73            android:alwaysRetainTaskState="true"
+73-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:45:13-49
+74            android:configChanges="orientation|screenSize|keyboardHidden"
+74-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:46:13-74
+75            android:exported="true"
+75-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:49:13-36
+76            android:launchMode="singleInstance"
+76-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:47:13-48
+77            android:screenOrientation="portrait" >
+77-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:48:13-49
+78            <intent-filter>
+78-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:50:13-54:29
+79                <action android:name="android.intent.action.MAIN" />
+79-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:51:17-69
+79-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:51:25-66
+80
+81                <category android:name="android.intent.category.LAUNCHER" />
+81-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:53:17-77
+81-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:53:27-74
 82            </intent-filter>
 83            <intent-filter>
-83-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:58:13-61:29
-84                <action android:name="android.nfc.action.TAG_DISCOVERED" />
-84-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:59:17-76
-84-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:59:25-73
+83-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:56:13-64:29
+84                <category android:name="android.intent.category.DEFAULT" />
+84-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:57:17-76
+84-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:57:27-73
 85
-86                <category android:name="android.intent.category.DEFAULT" />
-86-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:49:17-76
-86-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:49:27-73
-87            </intent-filter>
-88            <intent-filter>
-88-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:63:13-66:29
-89                <action android:name="android.nfc.action.TECH_DISCOVERED" />
-89-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:64:17-77
-89-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:64:25-74
-90
-91                <category android:name="android.intent.category.DEFAULT" />
-91-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:49:17-76
-91-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:49:27-73
+86                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+86-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:58:17-77
+86-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:58:25-74
+87
+88                <data
+88-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:59:17-63:54
+89                    android:host="*"
+89-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:60:21-37
+90                    android:pathPrefix=""
+90-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:61:21-42
+91                    android:scheme="http" />
+91-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:62:21-42
 92            </intent-filter>
-93
-94            <meta-data
-94-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:68:13-70:59
-95                android:name="android.nfc.action.TECH_DISCOVERED"
-95-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:69:17-66
-96                android:resource="@xml/nfc_tech_filter" />
-96-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:70:17-56
-97        </activity>
-98        <activity android:name="com.lckj.browser.act.QrCodeActivity" />
-98-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:72:9-65
-98-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:72:19-53
-99        <activity
-99-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:47:9-53:63
-100            android:name="com.journeyapps.barcodescanner.CaptureActivity"
-100-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:48:13-74
-101            android:clearTaskOnLaunch="true"
-101-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:49:13-45
-102            android:screenOrientation="sensorLandscape"
-102-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:50:13-56
-103            android:stateNotNeeded="true"
-103-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:51:13-42
-104            android:theme="@style/zxing_CaptureTheme"
-104-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:52:13-54
-105            android:windowSoftInputMode="stateAlwaysHidden" />
-105-->[com.journeyapps:zxing-android-embedded:3.6.0] C:\Users\Administrator\.gradle\caches\transforms-2\files-2.1\f3cbf560ba8190f7c329f80bec282703\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:53:13-60
-106    </application>
-107
-108</manifest>
+93            <intent-filter>
+93-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:66:13-69:29
+94                <action android:name="android.nfc.action.TAG_DISCOVERED" />
+94-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:67:17-76
+94-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:67:25-73
+95
+96                <category android:name="android.intent.category.DEFAULT" />
+96-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:57:17-76
+96-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:57:27-73
+97            </intent-filter>
+98            <intent-filter>
+98-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:71:13-74:29
+99                <action android:name="android.nfc.action.TECH_DISCOVERED" />
+99-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:72:17-77
+99-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:72:25-74
+100
+101                <category android:name="android.intent.category.DEFAULT" />
+101-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:57:17-76
+101-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:57:27-73
+102            </intent-filter>
+103
+104            <meta-data
+104-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:76:13-78:59
+105                android:name="android.nfc.action.TECH_DISCOVERED"
+105-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:77:17-66
+106                android:resource="@xml/nfc_tech_filter" />
+106-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:78:17-56
+107        </activity>
+108        <activity android:name="com.lckj.browser.act.QrCodeActivity" />
+108-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:80:9-65
+108-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:80:19-53
+109
+110        <provider
+111            android:name="androidx.core.content.FileProvider"
+111-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:84:13-62
+112            android:authorities="com.lckj.browser.fileProvider"
+112-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:83:13-64
+113            android:exported="false"
+113-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:85:13-37
+114            android:grantUriPermissions="true" >
+114-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:86:13-47
+115            <meta-data
+115-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:87:13-89:54
+116                android:name="android.support.FILE_PROVIDER_PATHS"
+116-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:88:17-67
+117                android:resource="@xml/file_paths" />
+117-->G:\A_____TestDemo\NFCWebView\app\src\main\AndroidManifest.xml:89:17-51
+118        </provider>
+119
+120        <activity
+120-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:47:9-53:63
+121            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+121-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:48:13-74
+122            android:clearTaskOnLaunch="true"
+122-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:49:13-45
+123            android:screenOrientation="sensorLandscape"
+123-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:50:13-56
+124            android:stateNotNeeded="true"
+124-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:51:13-42
+125            android:theme="@style/zxing_CaptureTheme"
+125-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:52:13-54
+126            android:windowSoftInputMode="stateAlwaysHidden" />
+126-->[com.journeyapps:zxing-android-embedded:3.6.0] F:\jh_work\Jh_android\PrintDemo\.gradle\caches\transforms-3\6c8838cff68a8fdcea27ed2fd153f30d\transformed\jetified-zxing-android-embedded-3.6.0\AndroidManifest.xml:53:13-60
+127    </application>
+128
+129</manifest>

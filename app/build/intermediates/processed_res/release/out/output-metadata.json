@@ -1,18 +1,20 @@
 {
-  "version": 2,
+  "version": 3,
   "artifactType": {
     "type": "PROCESSED_RES",
     "kind": "Directory"
   },
   "applicationId": "com.lckj.browser",
-  "variantName": "processReleaseResources",
+  "variantName": "release",
   "elements": [
     {
       "type": "SINGLE",
       "filters": [],
+      "attributes": [],
       "versionCode": 9,
-      "versionName": "1.0.11",
+      "versionName": "2.0.1",
       "outputFile": "resources-release.ap_"
     }
-  ]
+  ],
+  "elementType": "File"
 }
